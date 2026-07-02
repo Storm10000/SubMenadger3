@@ -1,0 +1,6 @@
+{
+  "name": "SubManager",
+  "description": "A elegant and modern subscription manager for tracking expenses, upcoming payments, categories, and deep spending analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
